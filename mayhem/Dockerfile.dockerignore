@@ -1,0 +1,4 @@
+# Build context for mayhem/Dockerfile: the FULL repo incl. .git (the grader uses the history);
+# only local build outputs are dropped — build.sh recreates them inside the image.
+/build-mayhem/
+/fuzz_*
