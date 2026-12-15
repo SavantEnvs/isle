@@ -1,0 +1,8 @@
+project: savantenvs/isle
+target: fuzz_sifile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sifile/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sifile
+    libfuzzer: true
